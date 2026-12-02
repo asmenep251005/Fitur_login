@@ -1,0 +1,52 @@
+
+<div class="container">
+  <h1>🎬 PRETTY MOVIE</h1>
+  <p>Temukan Film Favoritmu!</p>
+
+  <div id="loginBox">
+    <h2>Login Member</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="daftar()">Daftar</button>
+    <button onclick="login()">Login</button>
+    <p id="pesan"></p>
+  </div>
+
+  <div id="home" style="display:none">
+    <h2 id="welcome"></h2>
+    <button onclick="logout()">Logout</button>
+
+    <h2>🍿 Film Terbaru</h2>
+
+    <div class="film">
+      <h3>Avengers: Endgame</h3>
+      <p>Genre: Action, Adventure</p>
+      <p>Petualangan para pahlawan menyelamatkan dunia.</p>
+      <button onclick="favorit('Avengers: Endgame')">
+        ♡ Favorit
+      </button>
+    </div>
+
+    <div class="film">
+      <h3>Frozen II</h3>
+      <p>Genre: Animation, Fantasy</p>
+      <p>Kisah petualangan Elsa dan Anna.</p>
+      <button onclick="favorit('Frozen II')">
+        ♡ Favorit
+      </button>
+    </div>
+
+    <div class="film">
+      <h3>Inside Out 2</h3>
+      <p>Genre: Animation, Comedy</p>
+      <p>Kisah berbagai emosi dalam diri seorang remaja.</p>
+      <button onclick="favorit('Inside Out 2')">
+        ♡ Favorit
+      </button>
+    </div>
+
+    <h3>❤️ Film Favorit Saya</h3>
+    <p id="daftarFavorit"></p>
+  </div>
+</div>
